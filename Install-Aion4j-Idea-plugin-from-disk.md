@@ -1,9 +1,9 @@
 ## Install plugin from disk ##
 
-    1. In the Settings/Preferences dialog (⌘,), select Plugins.
-    2. In the Plugins dialog, click the "setting" icon and then click **Install Plugin from Disk**. 
-    3. Select the plugin archive file and click OK.
-    4. Click OK to apply the changes.
-    5. Now go to "Installed" tab. Verify if "Aion4j AVM Intellij Plugin" is installed or not.
-    6. Restart the IDE and open the project from File -> Open, select a maven AVM project folder.
+1. In the Settings/Preferences dialog (⌘,), select Plugins.
+2. In the Plugins dialog, click the "setting" icon and then click **Install Plugin from Disk**. 
+3. Select the plugin archive file and click OK.
+4. Click OK to apply the changes.
+5. Now go to "Installed" tab. Verify if "Aion4j AVM Intellij Plugin" is installed or not.
+6. Restart the IDE and open the project from File -> Open, select a maven AVM project folder.
 
