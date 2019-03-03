@@ -7,3 +7,4 @@
 5. Now go to "Installed" tab. Verify if "Aion4j AVM Intellij Plugin" is installed or not.
 6. Restart the IDE and open the project from File -> Open, select a maven AVM project folder.
 
+**Note** : If the maven avm project doesn't open properly. Close the IDE. Then delete .idea folder inside the project folder and try to open the project again in the IDE.
