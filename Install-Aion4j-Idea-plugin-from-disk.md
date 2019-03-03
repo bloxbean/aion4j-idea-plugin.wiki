@@ -1,4 +1,4 @@
-## Install plugin from disk
+## Install plugin from disk ##
 
     1. In the Settings/Preferences dialog (⌘,), select Plugins.
     2. In the Plugins dialog, click the "setting" icon and then click **Install Plugin from Disk**. 
