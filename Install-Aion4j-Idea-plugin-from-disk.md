@@ -1,3 +1,4 @@
+**Compatible with:** Intellij IDEA Community / Ultimate edition (v2018.3 or above)
 ## Install plugin from disk ##
 
 1. In the Settings/Preferences dialog (⌘,), select Plugins.
